@@ -1,0 +1,28 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Manrope', 'Segoe UI', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+    --color-porta-blue: #2563eb;
+    --color-porta-cyan: #00d4ff;
+    --color-porta-violet: #7c3aed;
+    --color-porta-navy: #111827;
+}
+
+@layer base {
+    html { color-scheme: dark; scroll-behavior: smooth; }
+    body { background: #030712; }
+    input, textarea, select { background-color: #070d1b; color: #f8fafc; }
+    input::placeholder, textarea::placeholder { color: #64748b; }
+    input:focus, textarea:focus, select:focus { border-color: #3b82f6; outline: 2px solid rgb(59 130 246 / .18); outline-offset: 1px; }
+    select option { background: #0b1224; color: #f8fafc; }
+    ::selection { background: rgb(37 99 235 / .55); color: white; }
+    [dir='ar'] body { font-family: 'Segoe UI', Tahoma, Arial, sans-serif; }
+}
+
+* { scrollbar-color: #334155 #070d1b; }
